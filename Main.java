@@ -1,7 +1,7 @@
 public class Main {
     public static void main(String[] args) {
     
-        String[] nomi = {"Luca", "Anna", "Marco", "Davide", "Elena"};
+        String[] nomi = {"Luca", "Anna", "Marco", "Davide", "Elena"};:
 
         for (int i = 0; i < nomi.length - 1; i++) {
             for (int j = 0; j < nomi.length - 1 - i; j++) {
